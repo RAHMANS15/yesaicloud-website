@@ -1,19 +1,37 @@
-import Image from 'next/image';
-import { ArrowRight, Cloud, ShieldCheck, BrainCircuit, Server, CheckCircle2, Mail, MapPin } from 'lucide-react';
-const services = [
- {icon: Cloud, title:'Azure Cloud Services', description:'Plan, migrate and manage secure cloud environments built for growth.', items:['Azure infrastructure','Cloud migration','Hybrid cloud','Backup & disaster recovery']},
- {icon: ShieldCheck, title:'Microsoft 365 & Security', description:'Strengthen collaboration, identity and endpoint management.', items:['Microsoft 365 administration','Microsoft Entra ID','Microsoft Intune','Identity & access management']},
- {icon: BrainCircuit, title:'Enterprise AI Solutions', description:'Explore practical AI agents and workflow automation for your business.', items:['AI agent strategy','Copilot Studio solutions','RAG applications','Workflow automation']},
- {icon: Server, title:'IT Infrastructure', description:'Reliable foundations for modern business operations.', items:['Windows Server & Active Directory','Virtualization','Networking','Infrastructure monitoring']},
-];
-const upcoming = ['AI Office Automation','AI Smart Camera Solutions','AI Agriculture Solutions','IoT Monitoring','AI HR & Billing Systems','Custom AI Applications'];
-export default function Home() {return <main>
- <header className="nav shell"><a className="brand" href="#home" aria-label="YES AI Cloud home"><Image src="/yes-ai-cloud-logo.png" alt="YES AI Cloud" width={240} height={80} className="brand-logo" priority /></a><nav aria-label="Main navigation"><a href="#services">Services</a><a href="#approach">Why YES</a><a href="#solutions">Solutions</a><a href="#about">About</a></nav><a className="nav-cta" href="#contact">Let's Talk <ArrowRight size={16}/></a></header>
- <section id="home" className="hero"><div className="hero-glow"/><div className="shell hero-grid"><div><span className="eyebrow"><span className="pulse"/> CLOUD • AI • INTELLIGENT AUTOMATION</span><h1>Build what's next.<br/><span>Intelligently.</span></h1><p className="hero-lead">Transform your business with secure cloud infrastructure, enterprise AI and intelligent automation.</p><p className="hero-sub">From Microsoft Azure and Microsoft 365 to AI agents and modern IT infrastructure, YES AI Cloud helps organizations build a stronger digital foundation.</p><div className="actions"><a className="button primary" href="#services">Explore Our Services <ArrowRight size={18}/></a><a className="button secondary" href="#contact">Request a Consultation</a></div><div className="hero-foot"><span><CheckCircle2 size={16}/> Cloud-first thinking</span><span><CheckCircle2 size={16}/> Security-focused</span><span><CheckCircle2 size={16}/> Global outlook</span></div></div><div className="visual" aria-label="Abstract cloud and AI network illustration"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="core"><Cloud size={74} strokeWidth={1.3}/><span>CONNECTED<br/>INTELLIGENCE</span></div><div className="node n1"><ShieldCheck size={23}/> Secure</div><div className="node n2"><BrainCircuit size={23}/> AI-powered</div><div className="node n3"><Server size={23}/> Scalable</div></div></div></section>
- <section id="services" className="section light"><div className="shell"><span className="section-kicker">WHAT WE DO</span><div className="section-heading"><h2>Technology that moves<br/>your business forward.</h2><p>Connected cloud, security, AI and infrastructure services tailored to your goals.</p></div><div className="cards">{services.map(s=><article className="card" key={s.title}><div className="icon"><s.icon size={27}/></div><h3>{s.title}</h3><p>{s.description}</p><ul>{s.items.map(i=><li key={i}>{i}</li>)}</ul><a href="#contact">Discuss your needs <ArrowRight size={16}/></a></article>)}</div></div></section>
- <section id="approach" className="section dark-band"><div className="shell split"><div><span className="section-kicker">OUR APPROACH</span><h2>Enterprise thinking.<br/><span>Practical execution.</span></h2></div><div><p>Technology works best when it solves real business problems. We focus on understanding your environment, designing the right architecture and building solutions with security and scalability in mind.</p><div className="steps"><span>01 <b>Discover</b></span><span>02 <b>Design</b></span><span>03 <b>Deliver</b></span></div></div></div></section>
- <section id="solutions" className="section light"><div className="shell"><span className="section-kicker">INNOVATION ROADMAP</span><h2>Exploring the future of AI.</h2><p className="section-intro">Ideas we're developing for tomorrow. These are upcoming solution concepts, not currently advertised as available services.</p><div className="chips">{upcoming.map(x=><div className="chip" key={x}><BrainCircuit size={18}/>{x}<span>Upcoming</span></div>)}</div></div></section>
- <section id="about" className="section about"><div className="shell split"><div><span className="section-kicker">ABOUT YES AI CLOUD</span><h2>Rooted in Hyderabad.<br/>Built for a connected world.</h2></div><div><p>YES AI Cloud is a cloud and AI solutions initiative of YES Technologies, based in Hyderabad, India. Our focus is helping businesses navigate modern infrastructure, Microsoft cloud technologies and emerging AI capabilities.</p><p>We aim to serve organizations in India and across international markets with thoughtful, adaptable technology solutions.</p></div></div></section>
- <section id="contact" className="section contact"><div className="shell contact-box"><div><span className="section-kicker">LET'S CONNECT</span><h2>Ready to build your<br/>next chapter?</h2><p>Tell us what you're working on. Let's explore how cloud, AI and infrastructure can support your goals.</p></div><div className="contact-actions"><a className="button primary" href="mailto:hello@yesaicloud.com?subject=YES%20AI%20Cloud%20Consultation%20Enquiry">Email Us <Mail size={18}/></a><span><MapPin size={16}/> Hyderabad, Telangana, India</span><small>Replace the example email address with a verified, active mailbox before launch.</small></div></div></section>
- <footer><div className="shell footer"><div><Image src="/yes-ai-cloud-logo.png" alt="YES AI Cloud" width={210} height={70} className="footer-logo" /><p>Empowering Businesses with Cloud, AI & Intelligent Automation.</p></div><div><span>© {new Date().getFullYear()} YES AI Cloud · YES Technologies</span><a href="mailto:hello@yesaicloud.com">Contact</a></div></div></footer>
- </main>}
+<section className="hero">
+  <div className="hero-content">
+
+    <div className="eyebrow">
+      CLOUD • AI • INTELLIGENT AUTOMATION
+    </div>
+
+    <h1>
+      Build what's next.
+      <br />
+      <span>Intelligently.</span>
+    </h1>
+
+    <p>
+      Transform your business with secure cloud
+      infrastructure, enterprise AI and intelligent
+      automation.
+    </p>
+
+    <div className="hero-actions">
+      <a href="#services" className="btn-primary">
+        Explore Our Services →
+      </a>
+
+      <a href="#contact" className="btn-secondary">
+        Request a Consultation
+      </a>
+    </div>
+
+    <div className="hero-trust">
+      <span>✓ Cloud-first thinking</span>
+      <span>✓ Security-focused</span>
+      <span>✓ Global outlook</span>
+    </div>
+
+  </div>
+</section>
