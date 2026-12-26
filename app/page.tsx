@@ -1,69 +1,19 @@
-import Image from "next/image";
-
-export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
-}
+import Image from 'next/image';
+import { ArrowRight, Cloud, ShieldCheck, BrainCircuit, Server, CheckCircle2, Mail, MapPin } from 'lucide-react';
+const services = [
+ {icon: Cloud, title:'Azure Cloud Services', description:'Plan, migrate and manage secure cloud environments built for growth.', items:['Azure infrastructure','Cloud migration','Hybrid cloud','Backup & disaster recovery']},
+ {icon: ShieldCheck, title:'Microsoft 365 & Security', description:'Strengthen collaboration, identity and endpoint management.', items:['Microsoft 365 administration','Microsoft Entra ID','Microsoft Intune','Identity & access management']},
+ {icon: BrainCircuit, title:'Enterprise AI Solutions', description:'Explore practical AI agents and workflow automation for your business.', items:['AI agent strategy','Copilot Studio solutions','RAG applications','Workflow automation']},
+ {icon: Server, title:'IT Infrastructure', description:'Reliable foundations for modern business operations.', items:['Windows Server & Active Directory','Virtualization','Networking','Infrastructure monitoring']},
+];
+const upcoming = ['AI Office Automation','AI Smart Camera Solutions','AI Agriculture Solutions','IoT Monitoring','AI HR & Billing Systems','Custom AI Applications'];
+export default function Home() {return <main>
+ <header className="nav shell"><a className="brand" href="#home" aria-label="YES AI Cloud home"><Image src="/yes-ai-cloud-logo.png" alt="YES AI Cloud" width={240} height={80} className="brand-logo" priority /></a><nav aria-label="Main navigation"><a href="#services">Services</a><a href="#approach">Why YES</a><a href="#solutions">Solutions</a><a href="#about">About</a></nav><a className="nav-cta" href="#contact">Let's Talk <ArrowRight size={16}/></a></header>
+ <section id="home" className="hero"><div className="hero-glow"/><div className="shell hero-grid"><div><span className="eyebrow"><span className="pulse"/> CLOUD • AI • INTELLIGENT AUTOMATION</span><h1>Build what's next.<br/><span>Intelligently.</span></h1><p className="hero-lead">Transform your business with secure cloud infrastructure, enterprise AI and intelligent automation.</p><p className="hero-sub">From Microsoft Azure and Microsoft 365 to AI agents and modern IT infrastructure, YES AI Cloud helps organizations build a stronger digital foundation.</p><div className="actions"><a className="button primary" href="#services">Explore Our Services <ArrowRight size={18}/></a><a className="button secondary" href="#contact">Request a Consultation</a></div><div className="hero-foot"><span><CheckCircle2 size={16}/> Cloud-first thinking</span><span><CheckCircle2 size={16}/> Security-focused</span><span><CheckCircle2 size={16}/> Global outlook</span></div></div><div className="visual" aria-label="Abstract cloud and AI network illustration"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="core"><Cloud size={74} strokeWidth={1.3}/><span>CONNECTED<br/>INTELLIGENCE</span></div><div className="node n1"><ShieldCheck size={23}/> Secure</div><div className="node n2"><BrainCircuit size={23}/> AI-powered</div><div className="node n3"><Server size={23}/> Scalable</div></div></div></section>
+ <section id="services" className="section light"><div className="shell"><span className="section-kicker">WHAT WE DO</span><div className="section-heading"><h2>Technology that moves<br/>your business forward.</h2><p>Connected cloud, security, AI and infrastructure services tailored to your goals.</p></div><div className="cards">{services.map(s=><article className="card" key={s.title}><div className="icon"><s.icon size={27}/></div><h3>{s.title}</h3><p>{s.description}</p><ul>{s.items.map(i=><li key={i}>{i}</li>)}</ul><a href="#contact">Discuss your needs <ArrowRight size={16}/></a></article>)}</div></div></section>
+ <section id="approach" className="section dark-band"><div className="shell split"><div><span className="section-kicker">OUR APPROACH</span><h2>Enterprise thinking.<br/><span>Practical execution.</span></h2></div><div><p>Technology works best when it solves real business problems. We focus on understanding your environment, designing the right architecture and building solutions with security and scalability in mind.</p><div className="steps"><span>01 <b>Discover</b></span><span>02 <b>Design</b></span><span>03 <b>Deliver</b></span></div></div></div></section>
+ <section id="solutions" className="section light"><div className="shell"><span className="section-kicker">INNOVATION ROADMAP</span><h2>Exploring the future of AI.</h2><p className="section-intro">Ideas we're developing for tomorrow. These are upcoming solution concepts, not currently advertised as available services.</p><div className="chips">{upcoming.map(x=><div className="chip" key={x}><BrainCircuit size={18}/>{x}<span>Upcoming</span></div>)}</div></div></section>
+ <section id="about" className="section about"><div className="shell split"><div><span className="section-kicker">ABOUT YES AI CLOUD</span><h2>Rooted in Hyderabad.<br/>Built for a connected world.</h2></div><div><p>YES AI Cloud is a cloud and AI solutions initiative of YES Technologies, based in Hyderabad, India. Our focus is helping businesses navigate modern infrastructure, Microsoft cloud technologies and emerging AI capabilities.</p><p>We aim to serve organizations in India and across international markets with thoughtful, adaptable technology solutions.</p></div></div></section>
+ <section id="contact" className="section contact"><div className="shell contact-box"><div><span className="section-kicker">LET'S CONNECT</span><h2>Ready to build your<br/>next chapter?</h2><p>Tell us what you're working on. Let's explore how cloud, AI and infrastructure can support your goals.</p></div><div className="contact-actions"><a className="button primary" href="mailto:hello@yesaicloud.com?subject=YES%20AI%20Cloud%20Consultation%20Enquiry">Email Us <Mail size={18}/></a><span><MapPin size={16}/> Hyderabad, Telangana, India</span><small>Replace the example email address with a verified, active mailbox before launch.</small></div></div></section>
+ <footer><div className="shell footer"><div><Image src="/yes-ai-cloud-logo.png" alt="YES AI Cloud" width={210} height={70} className="footer-logo" /><p>Empowering Businesses with Cloud, AI & Intelligent Automation.</p></div><div><span>© {new Date().getFullYear()} YES AI Cloud · YES Technologies</span><a href="mailto:hello@yesaicloud.com">Contact</a></div></div></footer>
+ </main>}
