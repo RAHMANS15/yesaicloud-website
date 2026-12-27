@@ -1,29 +1,29 @@
-# YES AI Cloud homepage starter
+# YES AI Cloud | Enterprise Website
 
-Option C: premium cloud + AI homepage built with Next.js App Router, TypeScript and Tailwind CSS.
+Original YES AI Cloud branding with a premium dark navy / cyan enterprise visual direction inspired by the supplied YES TECH GROUP screenshots, without copying its claims or identity.
 
-## Run locally
+## Pages
+Home, Cloud Services, Microsoft 365 & Security, AI Solutions / AI Office, IT Infrastructure, Solutions, About, Contact.
 
-```bash
-npm install
-npm run dev
-```
+## Local development
+`npm install` then `npm run dev`. Run `npm run build` before deployment.
 
-Open http://localhost:3000.
+## Deploy on Vercel
+Upload the **contents of this folder** to the root of `RAHMANS15/yesaicloud-website` (not the enclosing folder). Keep Vercel Root Directory empty and Framework Next.js. Commit to main and review the new deployment.
 
-## Before production
+## Before public launch
+- Verify all services and company claims. Upcoming concepts are labelled upcoming.
+- Replace `hello@yesaicloud.com` with an active mailbox; no working contact form is included.
+- Add Privacy Policy, Terms, consent and anti-spam protection before collecting leads.
+- Check mobile behavior, accessibility and production build.
+- Connect domain only after preview verification; preserve Microsoft 365 DNS records.
 
-- Replace `hello@yesaicloud.com` with a verified active business email address.
-- Confirm all marketing copy accurately reflects currently available services.
-- Add Privacy Policy and Terms pages before collecting enquiries.
-- Add a production contact form with server-side validation, spam protection and consent handling if required.
-- Verify mobile layout, accessibility and build with `npm run build`.
-- Configure deployment for the chosen hosting provider and connect yesaicloud.com DNS only after testing.
+Visual in this file was generated with Microsoft Copilot.
 
-This is a homepage starter, not a deployed site or a complete eight-page website.
+## New in this iteration
+- FAQ section on the homepage
+- Sitemap and robots metadata routes
+- Draft privacy notice route; review and replace before launch
+- Focus-visible styling for links and FAQ controls
 
-## Logo integration
-
-The approved logo concept is included at `public/yes-ai-cloud-logo.png` and used in the homepage navigation and footer. The transparent PNG has been trimmed to its visible artwork. Check its legibility at mobile sizes before production.
-
-Website updates follow automated testing and production review.
+No customer data is collected by the site starter. The contact address remains an unverified placeholder.

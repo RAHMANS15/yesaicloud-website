@@ -1,41 +1,6 @@
-export default function HomePage() {
-  return (
-    <section className="hero">
-  <div className="hero-content">
-
-    <div className="eyebrow">
-      CLOUD • AI • INTELLIGENT AUTOMATION
-    </div>
-
-    <h1>
-      Build what's next.
-      <br />
-      <span>Intelligently.</span>
-    </h1>
-
-    <p>
-      Transform your business with secure cloud
-      infrastructure, enterprise AI and intelligent
-      automation.
-    </p>
-
-    <div className="hero-actions">
-      <a href="#services" className="btn-primary">
-        Explore Our Services →
-      </a>
-
-      <a href="#contact" className="btn-secondary">
-        Request a Consultation
-      </a>
-    </div>
-
-    <div className="hero-trust">
-      <span>✓ Cloud-first thinking</span>
-      <span>✓ Security-focused</span>
-      <span>✓ Global outlook</span>
-    </div>
-
-  </div>
-    </section>
-  );
-}
+import Link from 'next/link';
+import Image from 'next/image';
+import { Cloud, BrainCircuit, ShieldCheck, Server, ArrowUpRight, Workflow, Network, Database, LockKeyhole, MonitorCog, CheckCircle2, Mail, MapPin, Cpu, ChevronRight } from 'lucide-react';
+const pillars=[{icon:BrainCircuit,title:'AI Agents & AI Office',description:'Design intelligent workflows, AI assistants and human-in-the-loop automation.',href:'/ai-solutions',tag:'AUTOMATION'},{icon:Cloud,title:'Multi-Cloud & Azure',description:'Cloud architecture, migration, hybrid infrastructure and resilience planning.',href:'/cloud-services',tag:'CLOUD'},{icon:ShieldCheck,title:'Microsoft 365 & Security',description:'Identity, endpoint management and security-first Microsoft environments.',href:'/microsoft-365-security',tag:'SECURITY'},{icon:Server,title:'IT Infrastructure',description:'Windows Server, Active Directory, virtualization and enterprise networking.',href:'/it-infrastructure',tag:'INFRASTRUCTURE'}];
+const values=[{icon:ShieldCheck,title:'Reliability',text:'Resilience, recoverability and infrastructure visibility designed into every architecture.'},{icon:LockKeyhole,title:'Security',text:'Identity-first controls, least privilege and defense-in-depth thinking.'},{icon:Network,title:'Integration',text:'Connecting cloud, on-premises infrastructure and business workflows.'},{icon:Workflow,title:'Practical Innovation',text:'Automation built around measurable business needs and human oversight.'}];
+export default function Home(){return <><section className="hero grid-bg"><div className="wrap hero-grid"><div><div className="label">◆ CLOUD INFRASTRUCTURE & AUTONOMOUS AI OFFICE</div><h1>ENGINEERED FOR<br/><em>INTELLIGENT</em><br/>ENTERPRISES.</h1><p className="lead">Build secure, scalable cloud infrastructure and transform operations with practical AI agents, intelligent workflows and modern Microsoft technologies.</p><div className="button-row"><Link className="btn" href="/contact">Book a Consultation <ArrowUpRight size={17}/></Link><Link className="btn outline" href="/solutions">Explore Solutions <ChevronRight size={17}/></Link></div><div className="metrics"><div><strong>04</strong><span>CORE SERVICE DOMAINS</span></div><div><strong>AI + CLOUD</strong><span>CONNECTED STRATEGY</span></div><div><strong>GLOBAL</strong><span>BUSINESS OUTLOOK</span></div></div></div><div className="hero-console"><div className="console-top"><span>🔵 🟢</span><span>YES_CLOUD // INFRASTRUCTURE</span></div><Image src="/datacenter.png" alt="Modern enterprise server infrastructure" width={1000} height={750} priority/><div className="console-bottom"><span className="status-dot"/> CLOUD • SECURITY • AUTOMATION</div></div></div></section><section className="section"><div className="wrap"><div className="label">◆ OUR CAPABILITIES</div><h2>FOUR PILLARS. ONE CONNECTED VISION.</h2><p className="muted intro">Cloud infrastructure and AI office solutions, designed to work together.</p><div className="pillar-grid">{pillars.map(({icon:Icon,...x})=><Link href={x.href} className="pillar" key={x.title}><div className="pillar-icon"><Icon size={30}/></div><div className="tag">{x.tag}</div><h3>{x.title}</h3><p>{x.description}</p><span className="card-link">Explore capability <ArrowUpRight size={17}/></span></Link>)}</div></div></section><section className="section section-alt"><div className="wrap"><div className="label">◆ THE AUTONOMOUS AI OFFICE</div><div className="feature-grid"><div><h2>AN AI OFFICE THAT WORKS WITH YOUR BUSINESS.</h2><p className="muted">Our long-term vision brings specialized AI agents together for knowledge retrieval, operational tasks, approvals and reporting. We start with well-defined workflows, secure data access and human review.</p><Link className="btn" href="/ai-solutions">Explore AI Office <ArrowUpRight size={17}/></Link></div><div className="stack"><div><BrainCircuit/> AI Agents <span>Orchestration & task support</span></div><div><Database/> Enterprise Knowledge <span>Retrieval-augmented answers</span></div><div><ShieldCheck/> Human Oversight <span>Approval gates & access controls</span></div><div><MonitorCog/> Cloud Operations <span>Monitoring & infrastructure workflows</span></div></div></div></div></section><section className="section"><div className="wrap"><div className="label">◆ GUIDING PRINCIPLES</div><h2>BUILT ON TECHNICAL DISCIPLINE.</h2><div className="value-grid">{values.map(({icon:Icon,...v})=><article className="value" key={v.title}><Icon size={30}/><h3>{v.title}</h3><p>{v.text}</p></article>)}</div></div></section><section className="section section-alt"><div className="wrap"><div className="label">◆ COMMON QUESTIONS</div><h2>YOUR CLOUD & AI QUESTIONS, ANSWERED.</h2><div className="faq-grid"><details><summary>Can YES AI Cloud help with hybrid infrastructure?</summary><p>Our service scope includes Azure planning, hybrid connectivity, identity integration and infrastructure modernization. Specific delivery requirements are agreed during discovery.</p></details><details><summary>What is an Autonomous AI Office?</summary><p>It is our vision for coordinated AI agents that assist with repeatable operations, enterprise knowledge and workflows while preserving human oversight.</p></details><details><summary>Are all AI solutions available today?</summary><p>No. Roadmap concepts such as AI agriculture, smart cameras and HR automation are marked as upcoming until they are ready for delivery.</p></details><details><summary>How do we begin a project?</summary><p>Start with a consultation to define your goals, existing environment, security requirements and realistic project scope.</p></details></div></div></section><section className="section cta"><div className="wrap cta-row"><div><div className="label">◆ START A CONVERSATION</div><h2>LET'S DESIGN WHAT'S NEXT.</h2><p className="muted">Discuss cloud modernization, Microsoft security or an AI automation opportunity.</p></div><Link className="btn" href="/contact">Contact YES AI Cloud <ArrowUpRight size={17}/></Link></div></section></>}
