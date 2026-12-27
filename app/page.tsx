@@ -1,4 +1,6 @@
-<section className="hero">
+export default function HomePage() {
+  return (
+    <section className="hero">
   <div className="hero-content">
 
     <div className="eyebrow">
@@ -34,4 +36,6 @@
     </div>
 
   </div>
-</section>
+    </section>
+  );
+}
