@@ -1,26 +1,113 @@
-@import "tailwindcss";
+/* =========================================
+   YES AI CLOUD
+   Homepage Alignment & Button Fix
+========================================= */
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Center homepage content */
+
+.hero {
+  padding-left: 24px;
+  padding-right: 24px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.hero-content {
+  width: 100%;
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Premium hero buttons */
+
+.hero-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.hero-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 50px;
+  padding: 14px 26px;
+
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+
+  border-radius: 9px;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.hero-actions a:first-child {
+  background: #078ee7;
+  color: #ffffff;
+  border: 1px solid #078ee7;
+}
+
+.hero-actions a:first-child:hover {
+  background: #22b7ef;
+  color: #061426;
+}
+
+.hero-actions a:last-child {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #50718e;
+}
+
+.hero-actions a:last-child:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Trust indicators */
+
+.hero-trust,
+.hero-features {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.hero-trust span,
+.hero-features span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #c7dcef;
+  font-size: 14px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+  .hero {
+    padding-left: 20px;
+    padding-right: 20px;
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions a {
+    width: 100%;
+  }
+
+  .hero-trust,
+  .hero-features {
+    gap: 12px;
+  }
 }
