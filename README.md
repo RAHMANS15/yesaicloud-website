@@ -25,3 +25,5 @@ This is a homepage starter, not a deployed site or a complete eight-page website
 ## Logo integration
 
 The approved logo concept is included at `public/yes-ai-cloud-logo.png` and used in the homepage navigation and footer. The transparent PNG has been trimmed to its visible artwork. Check its legibility at mobile sizes before production.
+
+Website updates follow automated testing and production review.
